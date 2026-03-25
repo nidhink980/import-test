@@ -1,0 +1,186 @@
+type: taskWorkflow
+actions:
+  abortActions: []
+  emailNotifications: []
+  setVariableActions: []
+  snmpNotifications: []
+  systemOperations: []
+avgRunTime: 6
+avgRunTimeDisplay: 6 Seconds
+calculateCp: false
+calendar:
+cpDuration:
+cpDurationUnit: Minutes
+criticalEndpoints: []
+customChoiceField1:
+  label:
+  value:
+customField1:
+  label:
+  value:
+customField2:
+  label:
+  value:
+efDayConstraint: None
+efDuration: 00:00:00:00
+efEnabled: false
+efNthAmount: 5
+efOffsetDuration:
+efOffsetDurationUnit: Minutes
+efOffsetPercentage: 0
+efOffsetType: Percentage
+efTime: 00:00
+efType: Time
+enforceVariables: false
+exclusiveTasks: []
+exclusiveWithSelf: false
+executionRestriction: None
+exportReleaseLevel: 7.9.2.1
+exportTable: ops_task_workflow
+firstRun: 2026-03-06 10:58:37 -0500
+holdResources: false
+instanceWait: -- None --
+instanceWaitLookup: Task
+lastRun: 2026-03-20 07:15:51 -0400
+lastRunTime: 122
+lastRunTimeDisplay: 2 Minutes 2 Seconds
+layoutOption: -- None --
+lfDayConstraint: None
+lfDuration: 00:00:00:00
+lfEnabled: false
+lfNthAmount: 5
+lfOffsetDuration:
+lfOffsetDurationUnit: Minutes
+lfOffsetPercentage: 0
+lfOffsetType: Percentage
+lfTime: 00:00
+lfType: Time
+lockVariables: false
+logLevel: Inherited
+lsDayConstraint: None
+lsDuration: 00:00:00:00
+lsEnabled: false
+lsNthAmount: 5
+lsTime: 00:00
+lsType: Time
+maxRunTime: 122
+maxRunTimeDisplay: 2 Minutes 2 Seconds
+minRunTime: 0
+minRunTimeDisplay: 0 Seconds
+name: Workflow1
+notes: []
+numberOfTasks: 5
+opswiseGroups: []
+overrideCalendar: false
+overrideInstanceWait: "No"
+resPriority: 10
+resPriorityVar:
+resolveNameImmediately: false
+restrictionPeriod: None
+restrictionPeriodAfterDate:
+restrictionPeriodAfterTime:
+restrictionPeriodBeforeDate:
+restrictionPeriodBeforeTime:
+restrictionPeriodDateList: []
+retainSysIds: true
+runCount: 102
+runCriteria: []
+runTime: 660
+simulation: false
+skippedOption: Show Skipped
+startHeld: false
+startHeldReason:
+stepActions: []
+stepConditions: []
+summary:
+sysId: 7770c933b1494083a4f88654e6c2e21d
+timeZonePref: -- System Default --
+twDelayAmount:
+twDelayDuration: 00:00:00:00
+twDelayType: None
+twWaitAmount:
+twWaitDayConstraint: None
+twWaitDuration: 00:00:00:00
+twWaitTime: 00:00
+twWaitType: None
+twWorkflowOnly: -- System Default --
+userEstimatedDuration:
+variables: []
+version: 12
+virtualResources: []
+workflowEdges:
+- condition:
+    value: Success
+  sourceId:
+    taskName: PWDtask
+    value: '3'
+  straightEdge: true
+  targetId:
+    taskName: Task2
+    value: '4'
+- condition:
+    value: Success
+  sourceId:
+    taskName: Task2
+    value: '4'
+  straightEdge: true
+  targetId:
+    taskName: task3
+    value: '5'
+- condition:
+    value: Success
+  sourceId:
+    taskName: task3
+    value: '5'
+  straightEdge: true
+  targetId:
+    taskName: 'task4 '
+    value: '8'
+- condition:
+    firstValue: task1
+    operator: '='
+    secondValue: task1
+    type: Variable
+  sourceId:
+    taskName: Task2
+    value: '4'
+  straightEdge: true
+  targetId:
+    taskName: Failover
+    value: '11'
+workflowVertices:
+- alias:
+  conditionExpression:
+  task:
+    value: PWDtask
+  vertexId: '3'
+  vertexX: '30'
+  vertexY: '103.5'
+- alias:
+  conditionExpression:
+  task:
+    value: Task2
+  vertexId: '4'
+  vertexX: '143'
+  vertexY: '103.5'
+- alias:
+  conditionExpression:
+  task:
+    value: task3
+  vertexId: '5'
+  vertexX: '256'
+  vertexY: '25'
+- alias:
+  conditionExpression:
+  task:
+    value: 'task4 '
+  vertexId: '8'
+  vertexX: '369'
+  vertexY: '25'
+- alias:
+  conditionExpression:
+  task:
+    value: Failover
+  vertexId: '11'
+  vertexX: '256'
+  vertexY: '182'
